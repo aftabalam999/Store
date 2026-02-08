@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Store | Infinite Scroll</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-glob"></div>
+    <div class="background-glob-2"></div>
+    
+    <header>
+        <h1>Fake Store <span class="accent">Prime</span></h1>
+        <p>Discover our exclusive simulated collection.</p>
+    </header>
+
+    <main id="product-container" class="product-grid">
+        <!-- Products will be injected here -->
+    </main>
+
+    <div id="loader" class="loader-container">
+        <div class="spinner"></div>
+        <p>Loading more treasures...</p>
+    </div>
+
+    <div id="end-message" class="end-message hidden">
+        <p>You've seen it all! 🎉</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
